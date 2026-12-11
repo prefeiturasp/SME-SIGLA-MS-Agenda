@@ -1,5 +1,11 @@
 import os
 
+from dotenv import load_dotenv
+
+load_dotenv()
+os.environ.setdefault("SECRET_KEY", "test-secret-key")
+os.environ.setdefault("DB_PASSWORD", "postgres")
+
 from .settings import *
 
 # Middlewares do sigla_sdk podem não estar disponíveis no ambiente de testes.
